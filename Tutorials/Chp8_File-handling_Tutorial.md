@@ -1,7 +1,5 @@
 # Chapter 8: File Handling & Exceptions in C++
 
-> Exam-relevant extra chapter (DU B.Sc. CS — Programming Using C++)
-
 ---
 
 ## Table of Contents
